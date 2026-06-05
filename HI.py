@@ -1,3 +1,4 @@
 print("hi")
-hiqhbfciBIFB
-jndjbfqojj
+
+hi
+hi
